@@ -359,7 +359,8 @@ document.addEventListener('DOMContentLoaded', function () {
       { image: 'images/gallery/team/team-03.jpg', caption: '球队全家福 3' },
       { image: 'images/gallery/team/team-04.jpg', caption: '球队全家福 4' },
       { image: 'images/gallery/team/team-05.jpg', caption: '球队全家福 5' },
-      { image: 'images/gallery/team/team-06.jpg', caption: '球队全家福 6' }
+      { image: 'images/gallery/team/team-06.jpg', caption: '球队全家福 6' },
+      { image: 'images/gallery/team/team-07.jpg', caption: '球队全家福 7' }
     ],
     'match-moments': [
       { image: 'images/gallery/moments/moment-01.jpg', caption: '比赛瞬间 1' },
