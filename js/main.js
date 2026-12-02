@@ -352,7 +352,7 @@ document.addEventListener('DOMContentLoaded', function () {
       { image: 'images/honors/honor-2025-cup8-3rd.jpg', caption: '2025纺大杯八人制生材联队季军颁奖' },
       { image: 'images/honors/honor-2024-newcup-2nd.jpg', caption: '2024新生杯八人制生材联队亚军颁奖' },
       { image: 'images/honors/honor-2022-newcup-3rd.jpg', caption: '2022新生杯十一人制季军合影' },
-      { image: 'images/honors/honor-2026-award.jpg', caption: '2026纺大杯十一人制颁奖合影' }
+      { image: 'images/honors/honor-2026-award.jpg', caption: '2026-27纺大杯十一人制亚军颁奖合影' }
     ],
     'team-family': [
       { image: 'images/gallery/team/team-01.jpg', caption: '球队全家福 1' },
